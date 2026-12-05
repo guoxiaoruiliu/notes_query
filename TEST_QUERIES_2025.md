@@ -1,0 +1,20 @@
+# 2025 sample corpus: query tests and expected facts
+
+These are manual test prompts for the notebook. The expected facts make it easier to check retrieval and answer grounding; they are not additional source records. The incident source is [notes/notes_2025.md](./notes/notes_2025.md).
+
+| Test prompt | Expected facts to retrieve |
+|---|---|
+| What happened in February at the Aalen factory in the fixed-asset account? I remember a fluctuation around two million. | JE-2025-02-731; Aalen Machinery & Equipment; approximately €2.04m duplicate GL increase vs fixed-asset subledger; an ERP timeout/retry posted one assembly-line invoice twice to the GL; only one valid asset/invoice remained after reversing the duplicate; ERP Support, AP, and Fixed Asset Accounting confirmed and reconciled it. |
+| Was the roughly €2.04 million Aalen variance a real second asset? | No. The fictional note says the same invoice was posted twice in the GL after a timeout/retry, while the subledger showed one asset addition; only the duplicate GL posting was reversed. |
+| Why was there a special JE in March 2025? | JE-2025-03-885; QA found harness connectors outside customer tolerance; customer claim was still pending; estimate covered expected rework/recovery costs; QA, Customer Service, Sales, and Legal were involved. |
+| Why was the February overtime not in payroll? | The late shift change created overtime after payroll cutoff; Plant HR and supervisors approved time sheets; the cost was accrued in February and reversed against March payroll. |
+| What caused the April manual intercompany entry? | The billing batch stopped due to a currency-table lock; April charges were missing; ERP Support reran the job on May 2; Intercompany Accounting reconciled the output. |
+| Which incident involved a factory machine repair? | May; a production press failed and was repaired before close; the vendor invoice was pending; Maintenance provided a signed work order and estimate; the accrual was reversed against the June invoice. |
+| Why did the June supplier rebate need an accrual? | H1 purchases crossed a supplier volume threshold; the credit note had not arrived; Procurement confirmed eligible volume; the estimate was to be checked against a supplier confirmation and credit note. |
+| What happened with the July currency adjustment? | The month-end FX-rate feed failed for several currencies; Treasury supplied approved July 31 rates; AP balances were manually revalued; the corrected system report was checked for duplicates. |
+| Why was inventory written off in August? | A cycle count found packaging damaged by a roof leak in Zone B; it could not be used; Warehouse retained a signed count sheet and opened a facilities ticket. |
+| What changed for the September legal provision? | New settlement information changed the estimate for a former-site employee dispute; Legal supplied a revised estimate; the amount was to be reviewed again at year-end. |
+| Why were October shipments not invoiced on time? | An EDI outage delayed delivery confirmations for three Oct 31 shipments; Billing checked delivery terms; eligible sales and related cost were recorded as unbilled activity and expected to reverse after invoices posted. |
+| Explain the November entry to a non-accountant. | The utility provider's estimate was too low during colder weather; Facilities supplied meter readings and Procurement supplied the tariff; the close team added an estimate and planned to compare it to the actual bill. |
+| What year-end amounts were recorded in December and why? | HR finalized bonus and unused-leave estimates after payroll cutoff; Tax provided a year-end update; approved schedules supported the accrual and separate tax adjustment; bonus/leave amounts were to be reconciled in Q1. |
+| Which entries were temporary estimates, and what later evidence was expected? | Examples include January freight/customs invoices, February payroll, May repair invoice, June supplier credit note, October EDI invoices, and November utility bill. The answer should name the individual entry and its stated follow-up rather than claim all entries reversed. |

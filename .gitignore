@@ -22,3 +22,6 @@ chroma_db/
 # Environment secrets
 .env
 .vscode/
+
+
+notes/real_je.md
